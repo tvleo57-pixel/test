@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.submit">Submit Project | StudentProjectsHub</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">StudentProjectsHub</div>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="accepted-topics.html" data-i18n="nav.topics">Topics</a></li>
+          <li><a href="submit-project.html" data-i18n="nav.submit">Submit</a></li>
+          <li><a href="resources.html" data-i18n="nav.resources">Resources</a></li>
+          <li><a href="ask-question.html" data-i18n="nav.ask">Ask</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="documentation.html" data-i18n="nav.documentation">Documentation</a></li>
+        </ul>
+      </nav>
+      <div class="language-switcher">
+        <label for="language-switcher" class="visually-hidden" data-i18n="language.label">Change language</label>
+        <select id="language-switcher" data-i18n-aria-label="language.label" aria-label="Change language">
+          <option value="en">English</option>
+          <option value="sq">Shqip</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title" data-i18n="submit.heading">Submit Your Project Proposal</h1>
+      <p data-i18n="submit.description">Complete the form below with the details of your project. JavaScript validation ensures that the most critical information is captured before your proposal is sent to the reviewers.</p>
+      <form id="submit-project-form">
+        <div class="alert" role="alert"></div>
+        <div>
+          <label for="student-name" data-i18n="submit.form.nameLabel">Full Name</label>
+          <input type="text" id="student-name" name="name" placeholder="Your name" data-i18n-placeholder="submit.form.namePlaceholder" required>
+        </div>
+        <div>
+          <label for="student-email" data-i18n="submit.form.emailLabel">University Email</label>
+          <input type="email" id="student-email" name="email" placeholder="you@unitirana.edu" data-i18n-placeholder="submit.form.emailPlaceholder" required>
+        </div>
+        <div>
+          <label for="project-title" data-i18n="submit.form.titleLabel">Project Title</label>
+          <input type="text" id="project-title" name="title" placeholder="Project title" data-i18n-placeholder="submit.form.titlePlaceholder" required>
+        </div>
+        <div>
+          <label for="project-category" data-i18n="submit.form.categoryLabel">Category</label>
+          <select id="project-category" name="category" required>
+            <option value="" data-i18n="submit.form.categoryPrompt">Select category</option>
+            <option value="software" data-i18n="submit.form.categorySoftware">Software Engineering</option>
+            <option value="data" data-i18n="submit.form.categoryData">Data Science</option>
+            <option value="design" data-i18n="submit.form.categoryDesign">UX Design</option>
+            <option value="business" data-i18n="submit.form.categoryBusiness">Business Innovation</option>
+          </select>
+        </div>
+        <div>
+          <label for="project-summary" data-i18n="submit.form.summaryLabel">Project Summary</label>
+          <textarea id="project-summary" name="summary" rows="5" placeholder="Describe your objectives, methodology, and expected outcomes." data-i18n-placeholder="submit.form.summaryPlaceholder" required></textarea>
+        </div>
+        <div>
+          <label for="project-links" data-i18n="submit.form.linksLabel">Supporting Links</label>
+          <input type="url" id="project-links" name="links" placeholder="https://github.com/username/repository" data-i18n-placeholder="submit.form.linksPlaceholder">
+        </div>
+        <input type="submit" value="Submit Proposal" data-i18n-value="submit.form.submitButton">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer.submit">&copy; 2025 StudentProjectsHub. We are excited to read about your idea!</p>
+  </footer>
+</body>
+</html>
