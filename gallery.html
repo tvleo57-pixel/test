@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.gallery">Gallery | StudentProjectsHub</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">StudentProjectsHub</div>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="accepted-topics.html" data-i18n="nav.topics">Topics</a></li>
+          <li><a href="submit-project.html" data-i18n="nav.submit">Submit</a></li>
+          <li><a href="resources.html" data-i18n="nav.resources">Resources</a></li>
+          <li><a href="ask-question.html" data-i18n="nav.ask">Ask</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="documentation.html" data-i18n="nav.documentation">Documentation</a></li>
+        </ul>
+      </nav>
+      <div class="language-switcher">
+        <label for="language-switcher" class="visually-hidden" data-i18n="language.label">Change language</label>
+        <select id="language-switcher" data-i18n-aria-label="language.label" aria-label="Change language">
+          <option value="en">English</option>
+          <option value="sq">Shqip</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title" data-i18n="gallery.heading">Event Gallery</h1>
+      <p data-i18n="gallery.description">Moments from our project fairs, demo days, and workshops. Videos and images are sourced from student media teams.</p>
+      <div class="media-gallery">
+        <video width="640" height="360" controls>
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          <p data-i18n="gallery.videoFallback">Your browser does not support the video tag.</p>
+        </video>
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=1000&q=80" alt="Students presenting a project" width="300" data-i18n-alt="gallery.image1Alt">
+        <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1000&q=80" alt="Workshop collaboration" width="300" data-i18n-alt="gallery.image2Alt">
+        <iframe width="640" height="360" src="https://www.youtube.com/embed/0EdSQgLQ8m8" title="Student Demo Day" data-i18n-title="gallery.videoTitle" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer.gallery">&copy; 2025 StudentProjectsHub. Celebrating creativity in motion.</p>
+  </footer>
+</body>
+</html>
