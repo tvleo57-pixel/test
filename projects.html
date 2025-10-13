@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title.projects">Projects | StudentProjectsHub</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">StudentProjectsHub</div>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+          <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="accepted-topics.html" data-i18n="nav.topics">Topics</a></li>
+          <li><a href="submit-project.html" data-i18n="nav.submit">Submit</a></li>
+          <li><a href="resources.html" data-i18n="nav.resources">Resources</a></li>
+          <li><a href="ask-question.html" data-i18n="nav.ask">Ask</a></li>
+          <li><a href="about.html" data-i18n="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
+          <li><a href="documentation.html" data-i18n="nav.documentation">Documentation</a></li>
+        </ul>
+      </nav>
+      <div class="language-switcher">
+        <label for="language-switcher" class="visually-hidden" data-i18n="language.label">Change language</label>
+        <select id="language-switcher" data-i18n-aria-label="language.label" aria-label="Change language">
+          <option value="en">English</option>
+          <option value="sq">Shqip</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h1 class="section-title" data-i18n="projects.heading">Submitted Student Projects</h1>
+      <p data-i18n="projects.description">Each submission is catalogued with the student name, project title, and latest revision date. Faculty can open the linked documentation to review progress.</p>
+      <div class="responsive-table table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th data-i18n="projects.table.name">Name</th>
+              <th data-i18n="projects.table.title">Project Title</th>
+              <th data-i18n="projects.table.date">Date</th>
+              <th data-i18n="projects.table.links">Links</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ergys Onuzi</td>
+              <td>StudentProjectsHub</td>
+              <td>2025-10-13</td>
+              <td><a href="documentation.html" data-i18n="projects.link.documentation">Documentation</a></td>
+            </tr>
+            <tr>
+              <td>Arta Dervishi</td>
+              <td>Campus Mobility Insights</td>
+              <td>2025-05-12</td>
+              <td><a href="https://example.com/campus-mobility" target="_blank" rel="noopener" data-i18n="projects.link.externalDemo">External Demo</a></td>
+            </tr>
+            <tr>
+              <td>Rinor Gega</td>
+              <td>Virtual Labs Scheduler</td>
+              <td>2025-04-26</td>
+              <td><a href="submit-project.html" data-i18n="projects.link.resubmit">Resubmit</a></td>
+            </tr>
+            <tr>
+              <td>Elira Hoxha</td>
+              <td>Teaching Assistant Platform</td>
+              <td>2025-03-28</td>
+              <td><a href="https://example.com/teaching-platform" target="_blank" rel="noopener" data-i18n="projects.link.prototype">Prototype</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer.projects">&copy; 2025 StudentProjectsHub. Transparency and innovation in every submission.</p>
+  </footer>
+</body>
+</html>
