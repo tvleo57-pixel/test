@@ -11,6 +11,8 @@ const translations = {
     'nav.contact': 'Contact',
     'nav.gallery': 'Gallery',
     'nav.documentation': 'Documentation',
+    'nav.menuOpen': 'Menu',
+    'nav.menuClose': 'Close menu',
     'title.home': 'Home | StudentProjectsHub',
     'title.projects': 'Projects | StudentProjectsHub',
     'title.topics': 'Accepted Topics | StudentProjectsHub',
@@ -235,6 +237,8 @@ const translations = {
     'nav.contact': 'Kontakti',
     'nav.gallery': 'Galeria',
     'nav.documentation': 'Dokumentimi',
+    'nav.menuOpen': 'Menyja',
+    'nav.menuClose': 'Mbyll menynë',
     'title.home': 'Faqja kryesore | StudentProjectsHub',
     'title.projects': 'Projektet | StudentProjectsHub',
     'title.topics': 'Temat e pranuara | StudentProjectsHub',
@@ -450,6 +454,21 @@ const translations = {
 };
 
 let currentLanguage = 'en';
+let menuToggleButton = null;
+let isNavigationOpen = false;
+
+function updateMenuToggleLabel() {
+  if (!menuToggleButton) {
+    return;
+  }
+  const labelKey = isNavigationOpen ? 'nav.menuClose' : 'nav.menuOpen';
+  const labelText = translate(labelKey);
+  const labelSpan = menuToggleButton.querySelector('.menu-label');
+  if (labelSpan) {
+    labelSpan.textContent = labelText;
+  }
+  menuToggleButton.setAttribute('aria-label', labelText);
+}
 
 function translate(key, lang = currentLanguage) {
   const languagePack = translations[lang] || translations.en;
@@ -524,6 +543,8 @@ function applyTranslations(lang) {
   if (languageSwitcher && languageSwitcher.value !== lang) {
     languageSwitcher.value = lang;
   }
+
+  updateMenuToggleLabel();
 }
 
 function setupLanguageSwitcher(defaultLanguage) {
@@ -542,13 +563,55 @@ function setupLanguageSwitcher(defaultLanguage) {
 
 function initializeNavigation() {
   const currentPage = window.location.pathname.split('/').pop();
-  const navLinks = document.querySelectorAll('nav a');
+  const navLinks = document.querySelectorAll('#primary-navigation a');
   navLinks.forEach((link) => {
     const href = link.getAttribute('href');
     if (href === currentPage || (currentPage === '' && href === 'index.html')) {
       link.classList.add('active');
     }
   });
+
+  menuToggleButton = document.querySelector('.menu-toggle');
+  const navigation = document.querySelector('#primary-navigation');
+
+  if (!menuToggleButton || !navigation) {
+    return;
+  }
+
+  const toggleNavigation = (shouldOpen) => {
+    isNavigationOpen = shouldOpen;
+    navigation.classList.toggle('is-open', shouldOpen);
+    document.body.classList.toggle('nav-open', shouldOpen);
+    menuToggleButton.setAttribute('aria-expanded', shouldOpen ? 'true' : 'false');
+    updateMenuToggleLabel();
+  };
+
+  menuToggleButton.addEventListener('click', () => {
+    toggleNavigation(!isNavigationOpen);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth >= 960 && isNavigationOpen) {
+      toggleNavigation(false);
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && isNavigationOpen) {
+      toggleNavigation(false);
+      menuToggleButton.focus();
+    }
+  });
+
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      if (isNavigationOpen && window.innerWidth < 960) {
+        toggleNavigation(false);
+      }
+    });
+  });
+
+  toggleNavigation(false);
 }
 
 function validateSubmitProjectForm(event) {

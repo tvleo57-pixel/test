@@ -8,11 +8,15 @@
   <script defer src="assets/js/main.js"></script>
 </head>
 <body>
-  <header>
-    <div class="container">
-      <div class="logo">StudentProjectsHub</div>
-      <nav>
-        <ul>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">StudentProjectsHub</a>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="menu-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="primary-navigation" class="primary-nav">
+        <ul class="nav-list">
           <li><a href="index.html" data-i18n="nav.home">Home</a></li>
           <li><a href="projects.html" data-i18n="nav.projects">Projects</a></li>
           <li><a href="accepted-topics.html" data-i18n="nav.topics">Topics</a></li>
@@ -24,14 +28,14 @@
           <li><a href="gallery.html" data-i18n="nav.gallery">Gallery</a></li>
           <li><a href="documentation.html" data-i18n="nav.documentation">Documentation</a></li>
         </ul>
+        <div class="language-switcher">
+          <label for="language-switcher" class="visually-hidden" data-i18n="language.label">Change language</label>
+          <select id="language-switcher" data-i18n-aria-label="language.label" aria-label="Change language">
+            <option value="en">English</option>
+            <option value="sq">Shqip</option>
+          </select>
+        </div>
       </nav>
-      <div class="language-switcher">
-        <label for="language-switcher" class="visually-hidden" data-i18n="language.label">Change language</label>
-        <select id="language-switcher" data-i18n-aria-label="language.label" aria-label="Change language">
-          <option value="en">English</option>
-          <option value="sq">Shqip</option>
-        </select>
-      </div>
     </div>
   </header>
 
