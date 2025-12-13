@@ -244,6 +244,11 @@ section + section {
   overflow: hidden;
 }
 
+.hero-with-media {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  align-items: center;
+}
+
 .hero::after {
   content: '';
   position: absolute;
@@ -266,6 +271,29 @@ section + section {
   font-size: 1.05rem;
   position: relative;
   z-index: 1;
+}
+
+.hero-media {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-media figure {
+  margin: 0;
+}
+
+.hero-media img {
+  border-radius: 22px;
+  width: 100%;
+  height: auto;
+  box-shadow: var(--shadow-medium);
+  border: 1px solid rgba(17, 24, 39, 0.08);
+}
+
+.hero-media figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--muted-text);
 }
 
 .card-grid {

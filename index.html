@@ -11,8 +11,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">StudentProjectsHub</a>
-      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
-        <span class="menu-label">Menu</span>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" data-i18n-aria-label="nav.menuOpen">
+        <span class="menu-label" data-i18n="nav.menuOpen">Menu</span>
         <span class="menu-icon" aria-hidden="true"></span>
       </button>
       <nav id="primary-navigation" class="primary-nav">
@@ -40,25 +40,33 @@
   </header>
 
   <main>
-    <section class="hero">
-      <h2 data-i18n="index.hero.heading">Welcome to StudentProjectsHub</h2>
-      <p data-i18n="index.hero.description">StudentProjectsHub is the digital space where University of Tirana students showcase their ideas, submit semester projects, and collaborate with mentors. The platform offers a curated gallery, transparent review process, and an ever-growing repository of resources.</p>
-      <div class="card-grid">
-        <article class="card">
-          <h3 data-i18n="index.card1.title">Submit Your Proposal</h3>
-          <p data-i18n="index.card1.body">Upload your project concept, outline your methodology, and let faculty mentors guide your progress.</p>
-          <p><span class="badge" data-i18n="index.card1.badge">Forms</span><a href="submit-project.html" data-i18n="index.card1.link">Start submission</a></p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="index.card2.title">Browse Active Topics</h3>
-          <p data-i18n="index.card2.body">From adaptive tutoring to sustainability dashboards—discover topics that inspire your next project.</p>
-          <p><span class="badge" data-i18n="index.card2.badge">Topics</span><a href="accepted-topics.html" data-i18n="index.card2.link">View accepted topics</a></p>
-        </article>
-        <article class="card">
-          <h3 data-i18n="index.card3.title">Ask the Professors</h3>
-          <p data-i18n="index.card3.body">Need clarification about scope, deadlines, or deliverables? Use the contact form to reach the academic team.</p>
-          <p><span class="badge" data-i18n="index.card3.badge">Support</span><a href="ask-question.html" data-i18n="index.card3.link">Send a question</a></p>
-        </article>
+    <section class="hero hero-with-media">
+      <div class="hero-content">
+        <h2 data-i18n="index.hero.heading">Welcome to StudentProjectsHub</h2>
+        <p data-i18n="index.hero.description">StudentProjectsHub is the digital space where University of Tirana students showcase their ideas, submit semester projects, and collaborate with mentors. The platform offers a curated gallery, transparent review process, and an ever-growing repository of resources.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3 data-i18n="index.card1.title">Submit Your Proposal</h3>
+            <p data-i18n="index.card1.body">Upload your project concept, outline your methodology, and let faculty mentors guide your progress.</p>
+            <p><span class="badge" data-i18n="index.card1.badge">Forms</span><a href="submit-project.html" data-i18n="index.card1.link">Start submission</a></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="index.card2.title">Browse Active Topics</h3>
+            <p data-i18n="index.card2.body">From adaptive tutoring to sustainability dashboards—discover topics that inspire your next project.</p>
+            <p><span class="badge" data-i18n="index.card2.badge">Topics</span><a href="accepted-topics.html" data-i18n="index.card2.link">View accepted topics</a></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="index.card3.title">Ask the Professors</h3>
+            <p data-i18n="index.card3.body">Need clarification about scope, deadlines, or deliverables? Use the contact form to reach the academic team.</p>
+            <p><span class="badge" data-i18n="index.card3.badge">Support</span><a href="ask-question.html" data-i18n="index.card3.link">Send a question</a></p>
+          </article>
+        </div>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?auto=format&fit=crop&w=900&q=80" alt="Students collaborating on laptops" data-i18n-alt="index.hero.imageAlt">
+          <figcaption data-i18n="index.hero.imageCaption">Captured by ergys.dev during a StudentProjectsHub mentoring sprint.</figcaption>
+        </figure>
       </div>
     </section>
 

@@ -11,8 +11,8 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">StudentProjectsHub</a>
-      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
-        <span class="menu-label">Menu</span>
+      <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" data-i18n-aria-label="nav.menuOpen">
+        <span class="menu-label" data-i18n="nav.menuOpen">Menu</span>
         <span class="menu-icon" aria-hidden="true"></span>
       </button>
       <nav id="primary-navigation" class="primary-nav">
@@ -40,9 +40,20 @@
   </header>
 
   <main>
+    <section class="hero hero-with-media">
+      <div class="hero-content">
+        <h1 class="section-title" data-i18n="projects.heading">Submitted Student Projects</h1>
+        <p data-i18n="projects.description">Each submission is catalogued with the student name, project title, and latest revision date. Faculty can open the linked documentation to review progress.</p>
+      </div>
+      <div class="hero-media">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1584697964403-4253a3ba10aa?auto=format&fit=crop&w=900&q=80" alt="Laptop displaying a StudentProjectsHub dashboard overview" data-i18n-alt="projects.hero.imageAlt">
+          <figcaption data-i18n="projects.hero.imageCaption">ergys.dev curates each milestone before it is shared with reviewers.</figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section>
-      <h1 class="section-title" data-i18n="projects.heading">Submitted Student Projects</h1>
-      <p data-i18n="projects.description">Each submission is catalogued with the student name, project title, and latest revision date. Faculty can open the linked documentation to review progress.</p>
       <div class="responsive-table table-wrapper">
         <table>
           <thead>
@@ -55,26 +66,26 @@
           </thead>
           <tbody>
             <tr>
-              <td>Ergys Onuzi</td>
-              <td>StudentProjectsHub</td>
+              <td>ergys.dev</td>
+              <td>StudentProjectsHub Platform</td>
               <td>2025-10-13</td>
               <td><a href="documentation.html" data-i18n="projects.link.documentation">Documentation</a></td>
             </tr>
             <tr>
-              <td>Arta Dervishi</td>
-              <td>Campus Mobility Insights</td>
+              <td>ergys.dev Media</td>
+              <td>Mobility Insights Dashboard</td>
               <td>2025-05-12</td>
               <td><a href="https://example.com/campus-mobility" target="_blank" rel="noopener" data-i18n="projects.link.externalDemo">External Demo</a></td>
             </tr>
             <tr>
-              <td>Rinor Gega</td>
+              <td>ergys.dev Labs</td>
               <td>Virtual Labs Scheduler</td>
               <td>2025-04-26</td>
               <td><a href="submit-project.html" data-i18n="projects.link.resubmit">Resubmit</a></td>
             </tr>
             <tr>
-              <td>Elira Hoxha</td>
-              <td>Teaching Assistant Platform</td>
+              <td>ergys.dev Community</td>
+              <td>Adaptive Teaching Companion</td>
               <td>2025-03-28</td>
               <td><a href="https://example.com/teaching-platform" target="_blank" rel="noopener" data-i18n="projects.link.prototype">Prototype</a></td>
             </tr>
