@@ -36,3 +36,6 @@ Follow these steps to publish the project to a fresh GitHub repository:
    ```
 
 These commands upload the existing commit history and files so the project is available from your GitHub account.
+
+## Mobile App Architecture (Mburoja)
+- See `docs/mburoja-mobile-architecture.md` for the architecture-first React + Capacitor + Firebase blueprint, navigation tree, Firebase schema, Figma-first requirements, and execution order.
