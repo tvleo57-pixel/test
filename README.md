@@ -39,3 +39,19 @@ These commands upload the existing commit history and files so the project is av
 
 ## Mobile App Architecture (Mburoja)
 - See `docs/mburoja-mobile-architecture.md` for the architecture-first React + Capacitor + Firebase blueprint, navigation tree, Firebase schema, Figma-first requirements, and execution order.
+
+
+## Mburoja React Mobile Prototype
+A working React + TypeScript + Vite prototype is available in `mburoja-app/` with:
+- React Router tab navigation (`Home`, `Categories`, `Favorites`, `Settings`)
+- Category → Dua List → Dua Detail flow
+- Zustand favorites/settings state
+- Firebase configuration scaffold and offline cache helper
+- Tailwind-based mobile-first UI (390px layout)
+
+Run locally:
+```bash
+cd mburoja-app
+npm install
+npm run dev
+```
